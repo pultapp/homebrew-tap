@@ -1,6 +1,6 @@
 cask "pult" do
-  version "1.1.1"
-  sha256 "2345bd1116c51a49fddd391a57323f556f017a30a4e8a94b07880b5fa6c5b8dc"
+  version "1.1.2"
+  sha256 "f74caed735f5d2ffc4603f88bc2fa988e9f7360c57577f3138c155cdbfb56e59"
 
   url "https://getpult.app/download/Pult-#{version}.dmg"
   name "Pult"
